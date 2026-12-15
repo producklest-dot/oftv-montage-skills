@@ -1,0 +1,410 @@
+{
+ "about": "DUCK note text -> brain check id. Substring match, lowercase, Ukrainian + English. Longer keyword = stronger. Edited by eb-librarian when a note was misclassified (add the words DUCK used). Built 2026-11-21 from DUCK_notes_v26.md and the NOTES block of build_brain.py.",
+ "checks": {
+  "k_story_5": [
+   "dead start",
+   "nods",
+   "мертвий старт",
+   "мертвий початок",
+   "киває на початку"
+  ],
+  "k_story_6": [
+   "boring",
+   "нудн"
+  ],
+  "k_spatial_0": [
+   "overlaps her face",
+   "on her face",
+   "face/hair",
+   "на лиці",
+   "на обличчі",
+   "на волоссі"
+  ],
+  "k_spatial_1": [
+   "overlaps her hand",
+   "on her hand",
+   "на її руці",
+   "на руці",
+   "перекриває руку"
+  ],
+  "k_spatial_2": [
+   "covers the dolma",
+   "covers the dish",
+   "covers the food",
+   "закриває страву",
+   "закриває предмет",
+   "covers the"
+  ],
+  "k_spatial_3": [
+   "cut off at the bottom",
+   "обрізані знизу",
+   "обрізано краєм",
+   "cropped by the edge"
+  ],
+  "k_spatial_5": [
+   "too covered by her",
+   "hidden too much",
+   "сховане за нею",
+   "не читається за нею"
+  ],
+  "k_spatial_6": [
+   "labels overlap",
+   "підписи на карті налазять",
+   "налазять"
+  ],
+  "k_spatial_7": [
+   "over the subtitles",
+   "на субтитрах",
+   "графіка на субтитр"
+  ],
+  "k_quality_0": [
+   "jerking",
+   "jerky",
+   "shaky",
+   "shake",
+   "тряс",
+   "камера смикається"
+  ],
+  "k_quality_1": [
+   "blurry",
+   "out of focus",
+   "розфокус",
+   "нечітк"
+  ],
+  "k_quality_3": [
+   "finger",
+   "covers the lens",
+   "палець",
+   "палец"
+  ],
+  "k_quality_4": [
+   "glare",
+   "flare",
+   "блік",
+   "блик"
+  ],
+  "k_quality_5": [
+   "adjusts the camera",
+   "adjust the camera",
+   "поправляє камеру"
+  ],
+  "k_quality_6": [
+   "looks bad",
+   "виглядає невдало",
+   "негарно виглядає"
+  ],
+  "k_seam_0": [
+   "word cut off",
+   "words cut off",
+   "speech cut off",
+   "cut off at the transition",
+   "слово обрізане",
+   "обрізане слово",
+   "обрізали слово"
+  ],
+  "k_seam_2": [
+   "clumsy",
+   "street -> home",
+   "кривий стик",
+   "корявий",
+   "стик вулиця"
+  ],
+  "k_seam_3": [
+   "flashes for a split second",
+   "split second",
+   "flashes",
+   "спалах",
+   "блимає на мить"
+  ],
+  "k_seam_5": [
+   "zooms",
+   "zoom in/out",
+   "punch-in",
+   "zoom",
+   "зуми",
+   "зум"
+  ],
+  "k_seam_6": [
+   "torn",
+   "broken title",
+   "wipe",
+   "рвана заставка",
+   "рваний перехід",
+   "заставка",
+   "inappropriate transition"
+  ],
+  "k_dup_3": [
+   "twice",
+   "двічі"
+  ],
+  "k_dup_4": [
+   "bad take",
+   "duplicated takes",
+   "wrong/duplicated takes",
+   "невдалий дубль",
+   "поганий дубль"
+  ],
+  "k_story_7": [
+   "sense",
+   "logic",
+   "зміст речення",
+   "логіку речень",
+   "логіка"
+  ],
+  "k_picword_0": [
+   "shot that doesn't fit",
+   "doesn't fit",
+   "кадр не про те",
+   "не відповідає словам"
+  ],
+  "k_picword_1": [
+   "duplicates the next",
+   "дублює наступну"
+  ],
+  "k_picword_2": [
+   "while she talks about",
+   "still pops up",
+   "під розмову про",
+   "стікер не про те"
+  ],
+  "k_text_1": [
+   "хто перевіряв логіку",
+   "meaning of the sentence"
+  ],
+  "k_text_2": [
+   "misrecognised",
+   "misrecognized",
+   "wrong subtitles",
+   "розпізнані неправильно",
+   "неправильно розпізна"
+  ],
+  "k_text_3": [
+   "name is wrong",
+   "назва неправильна",
+   "ім'я неправильне"
+  ],
+  "k_text_4": [
+   "currency",
+   "shekel",
+   " ils",
+   "₪",
+   "валют",
+   "без валюти"
+  ],
+  "k_split_0": [
+   "subtitles cut",
+   "line break",
+   "line splits",
+   "subtitles broken",
+   "split from",
+   "субтитри поламані",
+   "субтитри обрізані",
+   "розірвано",
+   "рветься"
+  ],
+  "k_split_1": [
+   "too fast to read",
+   "не встигаю прочитати",
+   "занадто швидкий"
+  ],
+  "k_split_4": [
+   "too early",
+   "зарано",
+   "appears early"
+  ],
+  "k_hl_0": [
+   "highlight",
+   "підсвітка",
+   "підсвітку"
+  ],
+  "k_onetext_0": [
+   "old subtitles",
+   "double subtitles",
+   "старі субтитри",
+   "подвійні субтитри"
+  ],
+  "k_flicker_2": [
+   "leftover",
+   "remnants",
+   "flashing old insert",
+   "залишки",
+   "блимання старого"
+  ],
+  "k_motion_0": [
+   "glitch",
+   "flicker",
+   "мерехт",
+   "глюч"
+  ],
+  "k_motion_1": [
+   "jitter",
+   "тремтять",
+   "смикається графіка"
+  ],
+  "k_motion_2": [
+   "hangs too long",
+   "too long while",
+   "висить задовго",
+   "задовго"
+  ],
+  "k_motion_3": [
+   "appears too late",
+   "з'являється пізно"
+  ],
+  "k_stylec_0": [
+   "only one kind of graphic",
+   "one kind of graphic",
+   "duplicate \"did you know",
+   "два види графіки"
+  ],
+  "k_stylec_1": [
+   "consistent, polished look",
+   "один стиль"
+  ],
+  "k_stylec_2": [
+   "plate under",
+   "box under the text",
+   "плашка",
+   "плашк"
+  ],
+  "k_fresh_3": [
+   "unfinished",
+   "looks raw",
+   "raw look",
+   "сиро",
+   "недороблен",
+   "виглядає сиро"
+  ],
+  "k_purity_1": [
+   "russian",
+   "російськ",
+   "чужа мова",
+   "foreign speech"
+  ],
+  "k_purity_3": [
+   "click",
+   "клацан"
+  ],
+  "k_balance_2": [
+   "quiet places drop",
+   "тихі місця провалюються",
+   "провалю"
+  ],
+  "k_balance_4": [
+   "music switches",
+   "музика різко",
+   "перемикається"
+  ],
+  "k_balance_0": [
+   "music louder than",
+   "музика голосніша"
+  ],
+  "k_sfx_0": [
+   "transition sound",
+   "inappropriate sound",
+   "звук переходу",
+   "недоречний звук"
+  ],
+  "k_sfx_1": [
+   "hiss",
+   "spray",
+   "шипить",
+   "шипіння",
+   "балончик"
+  ],
+  "k_sfx_3": [
+   "pop sound",
+   "sticker sound",
+   "звук стікера"
+  ],
+  "k_accent_2": [
+   "hearts",
+   "сердечк"
+  ],
+  "k_child_0": [
+   "child close",
+   "дитина зблизька"
+  ],
+  "k_child_1": [
+   "child",
+   "kids",
+   "children",
+   "дитин",
+   "діти"
+  ],
+  "k_face_1": [
+   "blur faces",
+   "blur the faces",
+   "розмити лиця",
+   "блюр лиць",
+   "where did the people go"
+  ],
+  "k_even_0": [
+   "колір удома",
+   "colour at home",
+   "color at home",
+   "дім і вулиця"
+  ],
+  "k_even_2": [
+   "зламав вулицю",
+   "broke the street"
+  ],
+  "k_sync_0": [
+   "out of sync",
+   "з'їхав",
+   "синхрон",
+   "розсинхрон"
+  ],
+  "k_oftv_2": [
+   "broken frames",
+   "corrupt",
+   "биті кадри"
+  ],
+  "k_cover_4": [
+   "обкладинка шаблонна",
+   "cover looks like a template"
+  ],
+  "k_brand_1": [
+   "logo",
+   "brand",
+   "логотип",
+   "бренд",
+   "вивіск"
+  ],
+  "k_private_0": [
+   "license plate",
+   "номер машини",
+   "номери машин"
+  ],
+  "k_accept_3": [
+   "44 файли",
+   "too many final files",
+   "багато файлів final"
+  ]
+ },
+ "owner_override": {
+  "about": "check id -> role, when the critic checks the final but the fix belongs to a maker",
+  "k_fresh_3": "motion",
+  "k_fresh_x0": "motion",
+  "k_fresh_x1": "motion",
+  "k_fresh_x2": "motion",
+  "k_fresh_x4": "motion",
+  "k_fresh_0": "cutter",
+  "k_fresh_1": "cutter",
+  "k_fresh_y0": "cutter",
+  "k_fresh_x3": "cutter",
+  "k_fresh_x5": "cutter",
+  "k_flicker_1": "motion",
+  "k_flicker_2": "assembler",
+  "k_onetext_1": "assembler",
+  "k_child_4": "cutter",
+  "k_oftv_1": "sound"
+ },
+ "law_override": {
+  "about": "check id -> the brain law that overrides what DUCK literally asked in an old note",
+  "k_child_0": "l_kids: drop the shot, never blur (DUCK 2026-11-21 supersedes 'blur the child')",
+  "k_child_1": "l_kids: drop the shot, never blur (DUCK 2026-11-21 supersedes 'blur the child')",
+  "k_child_2": "l_kids: drop the shot, never blur",
+  "k_child_3": "l_kids: drop the insert"
+ }
+}

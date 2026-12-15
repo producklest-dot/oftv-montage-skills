@@ -1,0 +1,38 @@
+# Allowed proper names / brand words for the graphics spelling check (one per line; multi-word names are also used
+# to catch line breaks that split a name, e.g. "TEL / AVIV"). Project words flagged place/name/brand in words.json and
+# project.json "model" are added automatically. Model names: Latin spelling only as listed (LISA, never LIZA).
+OFTV
+OnlyFans
+Only Fans
+Sakura
+LISA
+Mona
+VICKY
+QUEENVICKY
+MALIKA
+Lana
+Megan
+Tel Aviv
+Tel Aviv-Yafo
+Yafo
+Jaffa
+Jaffa Clock Tower
+Old City
+Carmel Market
+Dizengoff
+Dizengoff Square
+Sarona
+Rothschild
+Neve Tzedek
+Shuk
+Shabbat
+Shalom
+Bauhaus
+White City
+Hummus
+Shakshuka
+Falafel
+Sabich
+Israel
+Knafeh
+Tel Aviv-Yafo

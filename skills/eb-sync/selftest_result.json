@@ -1,0 +1,127 @@
+{
+ "runs": {
+  "F56@20": {
+   "clip": "F56",
+   "at": 20.0,
+   "len": 40.0,
+   "cases": {
+    "raw_vs_raw": {
+     "expect_av_ms": 0.0,
+     "n_measured": 8,
+     "n_points": 8,
+     "av_median": -1.6,
+     "av_min": -3.5999999046325684,
+     "av_max": 4.400000095367432,
+     "err_ms": -1.6,
+     "clips_found": [
+      "F56"
+     ],
+     "verdict": "PASS"
+    },
+    "audio_plus200": {
+     "expect_av_ms": 200.0,
+     "n_measured": 8,
+     "n_points": 8,
+     "av_median": 198.5,
+     "av_min": 196.5,
+     "av_max": 204.5,
+     "err_ms": -1.5,
+     "clips_found": [
+      "F56"
+     ],
+     "verdict": "FAIL"
+    },
+    "audio_minus100": {
+     "expect_av_ms": -100.0,
+     "n_measured": 8,
+     "n_points": 8,
+     "av_median": -101.6,
+     "av_min": -103.5999984741211,
+     "av_max": -95.5999984741211,
+     "err_ms": -1.6,
+     "clips_found": [
+      "F56"
+     ],
+     "verdict": "FAIL"
+    },
+    "picture_late417": {
+     "expect_av_ms": -433.3,
+     "n_measured": 8,
+     "n_points": 8,
+     "av_median": -433.8,
+     "av_min": -437.79998779296875,
+     "av_max": -429.79998779296875,
+     "err_ms": -0.5,
+     "clips_found": [
+      "F56"
+     ],
+     "verdict": "FAIL",
+     "note": "tpad pads 13 whole frames = 433.3 ms"
+    }
+   },
+   "bias_summary": "raw-vs-raw median -1.6 ms (range -3.6..4.4); recovery errors: audio_plus200 -1.5 ms, audio_minus100 -1.6 ms, picture_late417 -0.5 ms"
+  },
+  "F86@2": {
+   "clip": "F86",
+   "at": 2.0,
+   "len": 25.0,
+   "cases": {
+    "raw_vs_raw": {
+     "expect_av_ms": 0.0,
+     "n_measured": 6,
+     "n_points": 6,
+     "av_median": -6.0,
+     "av_min": -8.0,
+     "av_max": 6.0,
+     "err_ms": -6.0,
+     "clips_found": [
+      "F86"
+     ],
+     "verdict": "PASS"
+    },
+    "audio_plus200": {
+     "expect_av_ms": 200.0,
+     "n_measured": 6,
+     "n_points": 6,
+     "av_median": 194.0,
+     "av_min": 192.0,
+     "av_max": 206.0,
+     "err_ms": -6.0,
+     "clips_found": [
+      "F86"
+     ],
+     "verdict": "FAIL"
+    },
+    "audio_minus100": {
+     "expect_av_ms": -100.0,
+     "n_measured": 6,
+     "n_points": 6,
+     "av_median": -106.0,
+     "av_min": -108.0,
+     "av_max": -94.0,
+     "err_ms": -6.0,
+     "clips_found": [
+      "F86"
+     ],
+     "verdict": "FAIL"
+    },
+    "picture_late417": {
+     "expect_av_ms": -433.3,
+     "n_measured": 6,
+     "n_points": 6,
+     "av_median": -440.0,
+     "av_min": -440.0,
+     "av_max": -428.0,
+     "err_ms": -6.7,
+     "clips_found": [
+      "F86"
+     ],
+     "verdict": "FAIL",
+     "note": "tpad pads 13 whole frames = 433.3 ms"
+    }
+   },
+   "bias_summary": "raw-vs-raw median -6.0 ms (range -8.0..6.0); recovery errors: audio_plus200 -6.0 ms, audio_minus100 -6.0 ms, picture_late417 -6.7 ms"
+  }
+ },
+ "bias_summary": "F56@20: raw-vs-raw median -1.6 ms (range -3.6..4.4); recovery errors: audio_plus200 -1.5 ms, audio_minus100 -1.6 ms, picture_late417 -0.5 ms | F86@2: raw-vs-raw median -6.0 ms (range -8.0..6.0); recovery errors: audio_plus200 -6.0 ms, audio_minus100 -6.0 ms, picture_late417 -6.7 ms"
+}

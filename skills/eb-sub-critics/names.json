@@ -1,0 +1,184 @@
+{
+ "schema": "names_dict/2",
+ "note": "SINGLE SOURCE OF TRUTH for proper-name spelling in subtitles AND graphics (merged 2026-11-22 from eb-gfx-critics/names.txt). key = canonical form (allowed as written); value = known wrong forms (ASR / typing). Readers: eb-subber (sublib.names_dict), eb-sub-critics (critlib.names), eb-gfx-critics spelling check (should read this file instead of names.txt). Multi-word keys are never split across lines. Model names: Latin spelling only as listed (LISA, never LIZA). Add per video: project names come from words.json flags (name/place/brand) + 50_build/cache/analyst/phrase_review.json lexicon. 'Yafo' is its own name (she may say the Hebrew name; do not rewrite her word to Jaffa).",
+ "names": {
+  "OFTV": [
+   "AFTV",
+   "OF TV",
+   "Of TV",
+   "OFT V",
+   "OnlyFans TV",
+   "Onlyfans TV",
+   "OFTB",
+   "EFTV"
+  ],
+  "OnlyFans": [
+   "Only Fans",
+   "Onlyfans",
+   "only fans",
+   "Only fans",
+   "OnlyFan",
+   "Only-Fans"
+  ],
+  "Tel Aviv": [
+   "Tel-Aviv",
+   "Telaviv",
+   "Tel Avive",
+   "Tell Aviv",
+   "tell Aviv",
+   "Tel Abib"
+  ],
+  "Jaffa": [
+   "Jafa",
+   "Yaffa",
+   "Jaffo",
+   "Java"
+  ],
+  "Israel": [
+   "Isreal",
+   "Israil"
+  ],
+  "Jerusalem": [
+   "Jerusalim"
+  ],
+  "shakshuka": [
+   "shakshouka",
+   "shakshukah",
+   "chakchouka",
+   "shak shuka"
+  ],
+  "knafeh": [
+   "kanafeh",
+   "knafe",
+   "kunafa",
+   "knafa",
+   "kenafeh",
+   "canafe"
+  ],
+  "hummus": [
+   "humus",
+   "houmous",
+   "hommus"
+  ],
+  "falafel": [
+   "felafel"
+  ],
+  "shawarma": [
+   "shwarma",
+   "shoarma"
+  ],
+  "sabich": [
+   "sabih"
+  ],
+  "halva": [
+   "halwa",
+   "halvah"
+  ],
+  "rugelach": [
+   "rugalach"
+  ],
+  "Florentin": [
+   "Florentine"
+  ],
+  "Carmel Market": [
+   "Karmel Market"
+  ],
+  "Neve Tzedek": [
+   "Neve Tsedek",
+   "Neveh Tzedek"
+  ],
+  "Dizengoff": [
+   "Dizengof",
+   "Disengoff"
+  ],
+  "Rothschild": [
+   "Rotschild",
+   "Rothchild"
+  ],
+  "shekels": [
+   "shekles",
+   "shekals",
+   "sheckels"
+  ],
+  "Sakura": [
+   "Sacura",
+   "Sakora"
+  ],
+  "Bauhaus": [
+   "Bau Haus"
+  ],
+  "Ben Gurion": [
+   "Ben-Gurion",
+   "Bengurion"
+  ],
+  "Yafo": [],
+  "Tel Aviv-Yafo": [
+   "Tel Aviv Yafo",
+   "Tel-Aviv-Yafo"
+  ],
+  "Jaffa Clock Tower": [],
+  "Old City": [],
+  "Dizengoff Square": [],
+  "Sarona": [],
+  "Shuk": [],
+  "Shabbat": [
+   "Shabat",
+   "Sabbat"
+  ],
+  "Shalom": [],
+  "White City": [],
+  "LISA": [
+   "LIZA",
+   "LIIZA",
+   "Liza",
+   "Lisa"
+  ],
+  "Mona": [],
+  "VICKY": [
+   "Vicky",
+   "Viky"
+  ],
+  "QUEENVICKY": [
+   "Queen Vicky",
+   "QueenVicky"
+  ],
+  "MALIKA": [
+   "Malika"
+  ],
+  "Lana": [],
+  "Megan": [
+   "Meghan"
+  ]
+ },
+ "currency_words": [
+  "shekel",
+  "shekels",
+  "nis",
+  "₪",
+  "dollar",
+  "dollars",
+  "$",
+  "euro",
+  "euros",
+  "€",
+  "pound",
+  "pounds",
+  "£",
+  "usd",
+  "eur"
+ ],
+ "price_context": [
+  "cost",
+  "costs",
+  "costed",
+  "price",
+  "prices",
+  "pay",
+  "paid",
+  "pays",
+  "for only",
+  "expensive",
+  "cheap",
+  "bill"
+ ]
+}
